@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dictionary — Modern UI 4</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="Dict.css">
+</head>
+
+<body>
+
+<section class="hero">
+  <div class="hero-inner">
+    <h1 class="hero-title">Dictionary</h1>
+
+    <div class="card">
+      <div class="search-bar">
+
+        <div class="search-wrap">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input id="searchInput" placeholder="Search a word…" />
+
+          <div class="voice-btn" id="voiceBtn">
+            <i class="fas fa-microphone"></i>
+          </div>
+        </div>
+
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <div class="result" id="result"></div>
+    </div>
+  </div>
+</section>
+
+<div class="voice-overlay" id="voiceOverlay">
+  <div class="voice-text" id="voiceText">Listening…</div>
+</div>
+
+<script src="Dict.js"></script>
+
+</body>
+</html>
